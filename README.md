@@ -1,1 +1,1 @@
-# dik2006.github.io
+# DIK2006.github.io
